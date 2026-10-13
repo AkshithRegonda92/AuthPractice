@@ -1,0 +1,19 @@
+
+### Register a user
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+  "name": "Akshith Regonda",
+  "email": "akshithregonda92@gmail.com",
+  "password": "Akshith@9816"
+}
+
+### Login
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "email": "akshithregonda92@gmail.com",
+  "password": "Akshith@9816"
+}

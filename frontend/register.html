@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Create an Account</h2>
+
+<form id="registerForm">
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <button type="button" id="sendOtpButton">Send OTP</button>
+
+    <div id="otpSection" hidden>
+        <label for="otp">Enter OTP</label>
+        <input
+                type="text"
+                id="otp"
+                name="otp"
+                inputmode="numeric"
+                pattern="[0-9]{6}"
+                maxlength="6"
+                placeholder="Enter 6-digit OTP"
+        >
+
+        <button type="button" id="verifyOtpButton">Verify OTP</button>
+    </div>
+
+    <p id="verificationStatus"></p>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required>
+
+    <button type="submit" id="registerButton" disabled>
+        Register
+    </button>
+
+</form>
+
+<p id="message"></p>
+
+<p>Already registered? <a href="login.html">Login here</a></p>
+
+<script src="script.js"></script>
+</body>
+</html>
